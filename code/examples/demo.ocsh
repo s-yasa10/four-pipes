@@ -1,0 +1,32 @@
+#!/usr/bin/env ocsh
+# demo.ocsh — script mode:  ./ocsh examples/demo.ocsh
+say "=== for ==="
+for f in alpha beta gamma; do
+    say "item: $f"
+done
+
+say "=== while (counter with expr) ==="
+i=0
+while [ $i -lt 3 ]; do
+    say "i = $i"
+    i=$(expr $i + 1)
+done
+
+say "=== if / else ==="
+if [ -d /tmp ]; then
+    say "/tmp exists"
+else
+    say "/tmp is missing"
+fi
+for n in 1 2 3 4; do
+    if [ $(expr $n % 2) -eq 0 ]; then
+        say "$n is even"
+    else
+        say "$n is odd"
+    fi
+done
+
+say "=== for over a command ==="
+for f in $(list /etc -> head -3); do
+    say "/etc entry: $f"
+done

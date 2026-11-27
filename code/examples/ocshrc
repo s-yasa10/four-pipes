@@ -1,0 +1,4 @@
+# ~/.ocshrc — executed when ocsh starts (copy it:  cp examples/ocshrc ~/.ocshrc)
+export EDITOR=nano
+GREETING="Bienvenue dans ocsh"
+say $GREETING, $USER
