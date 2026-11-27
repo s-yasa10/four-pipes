@@ -1,7 +1,7 @@
 # ocsh — mini-shell in C
 
 Systèmes d'Exploitation — UIR/ESIN — Projet 3 (Challenging, 19/20)
-Group: Yasmine, Salma, Hiba, Asmae — TP group <X>
+Group: Yasmine, Salma, Hiba, Asmae — TP group F
 
 `ocsh` is a command interpreter written in C on Linux (Ubuntu). It calls the kernel's
 system calls directly: `fork`, `execvp`, `waitpid`, `pipe`, `dup2`, `sigaction`, `setpgid`, `tcsetpgrp`.
