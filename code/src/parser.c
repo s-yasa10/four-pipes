@@ -8,7 +8,6 @@
 #include <signal.h>
 #include "ocsh.h"
 
-/* ---------- small growable string ---------- */
 typedef struct { char *s; size_t len, cap; } Buf;
 
 static void b_put(Buf *b, char c) {
