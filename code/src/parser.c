@@ -1,14 +1,4 @@
-/* parser.c — from a text line to executed pipelines.
- *
- *   "say $HOME -> wc -c > n.txt"
- *        |  1. tokenize(): split into tokens + expand $VAR, $?, $(...), quotes
- *        v
- *   [WORD say] [WORD /home/imane] [PIPE] [WORD wc] [WORD -c] [OUT] [WORD n.txt]
- *        |  2. run_segment(): build a Pipeline (array of Command)
- *        v
- *   cmds[0] = {say, /home/imane}   cmds[1] = {wc, -c, out="n.txt"}
- *        |  3. run_pipeline() in exec.c
- */
+
 #include <ctype.h>
 #include <stdio.h>
 #include <stdlib.h>
